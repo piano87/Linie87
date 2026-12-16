@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#142731">
+  <title>Linie 87 – Der Fahrgast von morgen</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c42223'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='43' fill='%23fff'%3E87%3C/text%3E%3C/svg%3E">
+  <link href="assets/ui.css" rel="stylesheet">
+</head>
+<body>
+  <canvas id="world" tabindex="0" aria-label="3D-Spielwelt. Mit gedrückter Maustaste umsehen. Mit Escape öffnest du das Menü."></canvas>
+  <main id="hud">
+    <div id="dispatch" hidden></div>
+    <div id="handset" hidden></div>
+    <div id="hunt-tools" hidden></div>
+    <div id="finder" hidden></div>
+    <section id="trip" hidden></section>
+    <nav id="controls" aria-label="Spielsteuerung" hidden></nav>
+    <section id="challenge" hidden></section>
+    <div id="toast" role="status" hidden></div>
+    <div id="prompt"></div>
+    <button type="button" id="pad" aria-label="Gehen. Zum Laufen bis an den Rand ziehen." hidden>
+      <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M43 14l7-6 7 6M43 22l7-6 7 6M43 86l7 6 7-6M14 43l-6 7 6 7M86 43l6 7-6 7"/>
+        <circle cx="50" cy="50" r="44" stroke-width="1" stroke-dasharray="1 9" opacity=".42"/>
+      </svg>
+      <i id="knob"></i>
+    </button>
+  </main>
+  <div id="overlay" hidden></div>
+  <div id="arrival" role="status" aria-label="Die 3D-Welt wird geladen">
+    <div><span>87</span><strong>Letzter Anschluss</strong></div>
+    <div class="journey"><i></i><i></i><i></i></div>
+    <div><span>Schalksmühle</span><span>Heedfeld</span><span>Lüdenscheid</span></div>
+  </div>
+  <div id="error" hidden></div>
+  <noscript><style>#arrival,#world{display:none}</style>Zum Spielen brauchst du JavaScript und WebGL 2.</noscript>
+  <script src="assets/three.min.js"></script>
+  <script src="assets/land.js"></script>
+  <script src="assets/region.js"></script>
+  <script src="assets/ansagen.js"></script>
+  <script src="assets/spiel.js"></script>
+</body>
+</html>

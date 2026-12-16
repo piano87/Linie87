@@ -1,0 +1,241 @@
+Linie 87 – Letzter Anschluss. Inoffizielles Projekt ohne Verbindung zur MVG.
+Eigene Spielwelt und Geräusche mit den unten aufgeführten Quellen. Ortsnamen,
+Fahrzeugbezeichnungen und Markennamen dienen zur Orientierung.
+
+Haltefolgen und ausgewählte Fahrzeiten nach DELFI e. V. Sollfahrplan (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+https://byepast.de/oepnv-atlas/linien/bus-87-maerkischer/
+Bearbeitet, ergänzt und verkürzt mit eigenen Spielzeiten. Abgleich anhand MVG,
+Transitland, Fahrplan.guru und öffentlich zugänglicher Linienbeschreibungen.
+https://www.mvg-online.de/fahren/fahrplaene/
+Ortsvergleich über Mapcarta und gerundete Wegpunkte. © OpenStreetMap-Mitwirkende,
+https://www.openstreetmap.org/copyright
+Lizenzen für THREE.js und die an Lato angepassten Schriftdateien stehen unter
+assets/THREE-LIZENZ.txt und assets/SCHRIFT-LIZENZ.txt.
+
+Ausführliche Quellenverzeichnisse stehen im Quellpaket unter recherche/.
+
+Ergänzende Geodaten der überarbeiteten Fassung
+
+DELFI e. V. · Sollfahrplandaten aufbereitet von gtfs.de (08.12.2026) und
+Zentrales Haltestellenverzeichnis · CC BY 4.0, gefiltert und umgerechnet.
+https://gtfs.de/de/feeds/de_full/
+https://www.delfi.de/de/leistungen-produkte/daten-dienste/
+Zwischenformate von Deutschlanddaten und Robin Linde
+https://github.com/raffleboxx-admin/Deutschlanddaten
+https://github.com/RobinLinde/robinlinde.github.io
+https://creativecommons.org/licenses/by/4.0/
+
+© GeoBasis-DE / BKG (2026) · Bundesamt für Kartographie und Geodäsie
+DGM200 · dl-de/by-2-0 · Ausschnitt, Rasterumrechnung, Interpolation,
+örtliche Modellierung und Anpassung des Straßenprofils.
+https://gdz.bkg.bund.de/index.php/default/digitales-gelandemodell-gitterweite-200-m-dgm200.html
+https://www.govdata.de/dl-de/by-2-0
+
+Statistische Ämter des Bundes und der Länder · Zensus 2022 (100-m-Gitter,
+Baualtersgruppen und Gebäudetypen) und Unfallatlas 2023–2025 (Ortsvergleich)
+Bearbeitete Auszüge, dl-de/by-2-0
+https://www.destatis.de/static/DE/zensus/gitterdaten/
+https://unfallatlas.statistikportal.de/
+https://www.govdata.de/dl-de/by-2-0
+
+Standortdaten © OpenStreetMap-Mitwirkende · Auszüge via Deutschlanddaten
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Die betreffenden Ortsdaten sind als gesonderte Auszüge unter ODbL 1.0
+in Linie-87-Quellcode.zip im Verzeichnis recherche/Geo enthalten.
+
+Grafikbibliothek und Spielmaterialien
+
+Three.js r160, Three.js Authors 2010–2023. MIT.
+https://github.com/mrdoob/three.js/tree/r160
+Die statische Exportliste von build/three.module.min.js wird mit
+tools/three.mjs für den Start per Doppelklick verpackt.
+
+Himmelsaufnahmen von Poly Haven, CC0 1.0.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+kloofendal_48d_partly_cloudy_puresky,
+kloppenheim_03_puresky, qwantani_dusk_2_puresky und qwantani_night_puresky
+von Greg Zaal und Jarod Guest. evening_road_01_puresky und
+sunflowers_puresky von Jarod Guest und Sergej Majboroda.
+Die obere Kugelhälfte wurde in RGBE gelesen, nach Helligkeitsverteilung und
+hellstem Punkt kalibriert und mit nichtlinearer Kodierung in WebP gepackt.
+Zu den einzelnen Motiven führt https://polyhaven.com/a/ gefolgt vom Namen.
+
+Materialdaten von ambientCG, Lennart Demes, CC0 1.0.
+https://docs.ambientcg.com/license/
+https://ambientcg.com/
+Asphalt 010, 015, 022. AsphaltDamageSet 001, 002. Bark 016.
+Bricks 005, 008, 014. Concrete 007, 023. Grass 003, 007.
+Foliage 001, 002, 003, 007. LeafSet 002, 005, 010, 014, 016, 017, 019, 024, 026.
+PaintedPlaster 017. PavingStones 001, 004, 019.
+RoofingTiles 003, 012B, 013B.
+Diffuse Farben, Strukturnormalen, Rauheit und Deckung wurden je Material
+kombiniert und neu gepackt. Vollständiges Verzeichnis mit Einzeldateien,
+Herkunft der Rohdaten (GitHub-Spiegel zuujis-cc0) und Prüfsummen in
+recherche/Materialien.json. Die Vorbereitung steht in tools/materials.mjs.
+
+Ergänzende Kartierung
+
+Wald und Parks, Wegegraph sowie daran angelehnte Straßendaten
+© OpenStreetMap-Mitwirkende, ODbL 1.0. Auszüge, Umrechnung, Zuordnung
+und eigene Ergänzungen. Stand der Auszüge 09.12.2026.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Die bearbeitbaren Daten sind im Quellpaket separat enthalten.
+
+Infrastrukturdaten, Modul 1, DB InfraGO AG. Stand 04.12.2026.
+Auszug und Bearbeitung der Bahnachsen und Brücken, CC BY 4.0.
+https://mobilithek.info/offers/922109165921083392
+https://creativecommons.org/licenses/by/4.0/
+
+Quelle: © WasserBLIcK/BfG und Zuständige Behörden der Länder, 15.12.2026.
+Überflutungstiefen-DE, 3. Zyklus. Teilraster, bearbeitet für den
+Vergleich von Tallagen. Eigene Modellierung der Gewässer. GeoNutzV.
+https://nokis.mdi-de-dienste.org/trefferanzeige?docuuid=51bc5f69-c33b-4f39-a13b-348b7801f6fe
+https://www.gesetze-im-internet.de/geonutzv/
+Ausgangspunkt der Auszüge sind die Deutschlanddaten, Einzelheiten und
+Prüfsummen in recherche/Geo/README.md und recherche/Geo/kartierung/.
+
+Straßen, Höhen und Gebäude der Kernregion
+
+Straßenverläufe, Busrelationen, Wasserläufe und Umgebung
+© OpenStreetMap-Mitwirkende, ODbL 1.0
+Geofabrik · Regierungsbezirk Arnsberg · Datenstand 14.12.2026
+https://download.geofabrik.de/europe/germany/nordrhein-westfalen/arnsberg-regbez.html
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Bearbeitung durch Ausschnitt, Ortskoordinaten, Ergänzung, Auswahl der Äste,
+Glättung und Anpassung der Kurven und Anschlusspunkte. Die abgeleiteten
+OSM-Datenbanken, insbesondere recherche/Geo/NRW/trassen.json, sind im
+Quellpaket unter ODbL 1.0 verfügbar.
+
+Land NRW · Bezirksregierung Köln, Geobasis NRW · dl-de/zero-2-0
+DGM1, LoD2-Gebäudemodelle, normalisiertes digitales Oberflächenmodell
+nDOM50 und digitale Orthophotos DOP10 mit Infrarotkanal. Spielbezogene
+Auswertung, Vereinfachung und eigene Oberflächengestaltung.
+https://www.opengeodata.nrw.de/produkte/geobasis/
+https://www.bezreg-koeln.nrw.de/system/files/media/document/file/lizenzbedingungen_geobasis_nrw.pdf
+https://www.govdata.de/dl-de/zero-2-0
+Dateinamen, Stände und SHA-256 im Quellpaket unter recherche/Geo/NRW.
+
+NRW-Sollfahrplandaten · AVV, NWL, VRR, VRS · CC BY 4.0
+Abgleich der MVG-Haltefolgen, Verkehrstage, Zeitlagen und Steigangaben
+mit den Spielwegen. GTFS-Auszug mit Datenstand 04.12.2026.
+https://www.opendata-oepnv.de/ht/de/organisation/bundeslaender/nrw/startseite
+https://gtfs.openvrr.de/google_transit.zip
+https://creativecommons.org/licenses/by/4.0/
+
+Deutsche Haltestellen- und Anschlussansagen, synthetisch erzeugt mit
+Piper und dem Modell Thorsten-Voice/Piper-Thorsten-CC0, Thorsten Müller.
+https://huggingface.co/Thorsten-Voice/Piper-Thorsten-CC0
+https://creativecommons.org/publicdomain/zero/1.0/
+Eigene Sprechtexte und Ausspracheanpassungen im Quellpaket. Keine
+Originalansagen der Verkehrsgesellschaft. Die Spracherzeugung ist ein
+getrennter Produktionsschritt. Zur Wiedergabe liegen alle Clips lokal vor.
+
+
+Fahrzeugformen nach den im Quellarchiv genannten Fotoreportagen und
+den Maßtabellen des Herstellers. Spielmodelle für Citaro und eCitaro.
+https://www.mercedes-benz-bus.com/de/de/models/ecitaro/facts-ecitaro.html
+https://lokaldirekt.de/news/ein-erster-blick-auf-und-in-den-neuen-e-bus-der-mvg
+Frei gestaltete Umläufe und Wagennummern. Keine offiziellen Werbemittel.
+
+
+Gesichter, Haar- und Augenformen aus den CC0-Kerndaten von MPFB
+und MakeHuman. MakeHuman-Team, Data Collection AB, Joel Palmius und
+Jonas Hauquier. Eigene Formmischungen, Texturatlas, vereinfachte
+Dreiecksnetze, Körper, Accessoires, Kleidung und Bewegung im Spiel.
+https://github.com/makehumancommunity/mpfb2/blob/master/LICENSE.md
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+https://creativecommons.org/publicdomain/zero/1.0/
+Details und Prüfsummen in recherche/Mitfahrende.md im Quellpaket.
+
+Talraum und Werk an der Asenbach
+Die Teilstücke der Hälver und der Volme in data/zufluesse.csv verwenden
+© OpenStreetMap-Mitwirkende, ODbL 1.0, siehe Hinweise oben. Wegnummern
+und zugeschnittene Grenzen stehen in tools/geoimport/fluss.py. DGM1
+von Geobasis NRW. Eigene Glättung von Wasserspiegel, Mündungen, Ufern,
+Durchlässen, Brücken und Höhe im örtlichen Spielsystem.
+Beobachtung zu Fensterteilung, Farbe, Widerlagern und Betriebsbrücke
+https://falkenroth-umformtechnik.de/2021/07/15/news-beitrag-1/
+https://falkenroth-umformtechnik.de/kontakt/
+Ausschließlich eigene Modellierung auf das LoD2-Gebäude. Keine Fotos
+oder grafischen Firmenzeichen übernommen. Seitlicher Ausbau angenähert.
+
+
+Straßenrand in recherche/Geo/NRW/bankett.json
+© OpenStreetMap-Mitwirkende, ODbL 1.0, siehe Hinweise oben. Seitentags,
+getrennte Fuß- und Radwege und eigener Abgleich des Fahrbahnrandes
+mit DOP10 und nDOM50 der Geobasis NRW. Ablauf in bankett.py.
+Eigene Deutung von Belag und Breite. Die Schraffur an der Heedfelder
+Landstraße ist an Messquerschnitten im Luftbild orientiert, das genaue
+Muster und die Ausläufe sind für die Spielgeometrie angepasst.
+
+
+Gartencenter Cordt an der Heedfelder Landstraße
+Schrägansicht bei come-on.de, Bildmotiv Cordt, ergänzend zur Aufsicht
+und den zwölf Gebäudeteilen von Geobasis NRW. Eigene 3D-Konstruktion.
+Die Fotos sind nur Beobachtungsvorlagen und werden nicht mitgeliefert.
+https://www.come-on.de/luedenscheid/luedenscheid-fehlen-gewerbeflaechen-seg-chef-mahnt-eine-neue-strategie-an-94229077.html
+https://www.come-on.de/luedenscheid/neue-nutzung-cordt-gelaende-heedfelder-strasse-blick-9403622.html
+
+
+Zusätzliche Dachdetails und Vorgärten in Waldesruh
+Geobasis NRW, LoD2, DOP10 RGBI, nDOM50 und DGM1, Datenlizenz Deutschland
+Zero 2.0 wie oben. Eigene Auswertung in tools/geoimport/dach.py. Auf den
+schrägen Dachebenen wurden aus spektralen Merkmalen, Form, Höhenkontrast
+und Lage 3.992 mögliche Aufbauten in Straßenumgebung abgeleitet.
+12 davon betreffen bereits separat gestaltete Gebäude und werden dort
+ausgelassen. Deutung als 468 Solarfelder und 3.512 Kaminaufsätze im Spiel.
+Diese Zählung beschreibt nur die Szene. Abschattung, Dachfenster und
+unterschiedliche Aufnahmezeitpunkte können die Zuordnung verfälschen.
+DOP10 und DGM1 dienten auch als Orientierung für die private Stichstraße,
+Stützmauer, Stellflächen und Gärten unterhalb und gegenüber Waldesruh.
+Farbgebung, Pflanzungen und Ausstattung sind eigene Näherungen.
+
+Golsberger Straße, Heedfelder Landstraße und Langenstück
+
+Geländelinien, Hallendächer, Belegung der Anlagen, Straße und Höfe
+nach DOP10, nDOM50, DGM1 und LoD2 aus NRW wie oben. Für die Orientierung
+die Grundrisse aus OpenStreetMap mit den Wegnummern 282506648, 282506649,
+948137614 und 297730563. Am Eingang zum Gewerbegebiet weichen einzelne
+Kartenbezeichnungen voneinander ab. Der südliche Glaskopf und die Halle
+sind am Bild der Firma Vogler für die Adresse Golsberger Straße 1 orientiert.
+Die Gestaltung zeigt eine Annäherung an diese Aufnahme. Sie gibt keine
+Auskunft über die aktuellen Eigentümer oder Nutzer der Gebäude.
+
+Vogler, Außenansicht mit roten Trägern, Verglasung und Werkszaun
+https://www.vogler-gmbh.com/kontakt/
+Seeberger, Hof, Verwaltung und Hallenabschlüsse am Langenstück
+https://www.karriere-suedwestfalen.de/seeberger
+https://www.come-on.de/volmetal/schalksmuehle/seeberger-baut-standort-schalksmuehle-heedfeld-8512670.html
+Übersicht aus der Golsberger Straße, älterer Stand von 2017
+https://www.come-on.de/bilder/2017/08/15/8596944/58497154-slm1608_gewerbegebiet_heedfeld-1biZzcyfe.jpg
+
+Fotos ausschließlich als Sehvorlage. Ausführung der Fenster, Tore,
+Fassadenschrift, Hecken, Schilder und Lkw im Detail frei gestaltet.
+Einmündung und Markierung an den Fahrweg der Simulation angepasst.
+Die Lastwagen auf dem Hof in Ramsloh sind stehende Szenenmodelle.
+
+Optionale Hilfe für das eigene WLAN
+
+QR Code generator library v1.8.0, Copyright (c) Project Nayuki.
+MIT-Lizenz. Die unveränderte Python-Datei enthält den Lizenztext.
+Im Quellcode vendor/qrcodegen.py, im Spielordner assets/qrcodegen.py.
+https://www.nayuki.io/page/qr-code-generator-library
+https://github.com/nayuki/QR-Code-generator/blob/v1.8.0/python/qrcodegen.py
+SHA-256 b089855caf16185c61421ea4927c1b213cf9468940d71fa8ab11ef83662dcc84
+Verwendung nur durch Handy.py, keine QR-Bibliothek im laufenden Spiel.
+
+
+Der Fahrgast von morgen
+
+Eigene Handlung, Dialoge, Gepäckmodell, Kartenansichten und Telefonsignal.
+Die statischen Fensterfotos sind Aufnahmen aus der Spielwelt mit den oben
+angegebenen Geodaten und Texturen. Die 27 zusätzlichen deutschen Sprachteile
+wurden mit demselben oben genannten Modell Piper-Thorsten-CC0 erzeugt.
+Die Aufnahmen sind lokal enthalten. Es gibt keine Sprachübertragung.
+Die Fallzeiten gehören zum simulierten Fahrplan. Es handelt sich um
+erfundene Geschichten ohne Verbindung zu realen Fahrgästen.

@@ -1,0 +1,60 @@
+LINIE 87  ·  DER FAHRGAST VON MORGEN
+Eine Erweiterung für „Letzter Anschluss“ im Märkischen Kreis
+
+Den ganzen ZIP-Ordner entpacken und index.html in Firefox oder Chromium öffnen.
+Sobald der Rathausplatz erscheint, J drücken oder „Der Fahrgast von morgen“
+antippen. Der erste Fall beginnt in Heedfeld. Die Uhr steht, bis du startest.
+
+Dein Ziel
+Finde den Fahrgast und fotografiere seinen gelben Rucksack im Bus vor der
+Uhrzeit, die auf dem Handy steht.
+
+1. Foto antippen, Ansage anhören oder Text lesen. M öffnet die Netzkarte.
+   Wähle mit + zwei Fahrtrichtungen zum Vergleichen. Tippe auf einen
+   gemeinsamen Halt für deine Verbindung. Beim Lesen steht die Zeit still.
+2. Unter „Steig wählen“ eine Abfahrt antippen. Du gehst zum Steig und
+   wartest auf diesen Wagen. Alternativ die Uhr selbst starten und gehen.
+   In Heedfeld führen 1 und 2 zu den beiden Steigen.
+3. An der offenen Tür selbst einsteigen. Im Bus einen Ausstieg wählen.
+   „Nächstes Ereignis“ beschleunigt bis zum nächsten wichtigen Moment.
+   Nach einer Nachricht kannst du die Fahrt oder das Warten fortsetzen.
+4. Schau durch die Fenster. Im Bus „Rucksack suchen“ und dann
+   „Rucksack fotografieren“ antippen. Der Sucher hält die Uhr an.
+   Die Zieltaste wechselt den Blickwinkel.
+5. Nach dem Fang auf das Foto tippen, um ein Lieblingsbild zu behalten.
+   Hast du die Tasche schon beim Einrollen gesehen, kann auch der Blick
+   vom Bordstein zur Wahl stehen. „Beide Wege“ zeigt die Auswertung.
+   Tippe im Fallalbum auf ein Fundfoto, um es als JPG zu speichern.
+
+J   Erster Fall oder Fallauswahl     I   Alle erhaltenen Nachrichten
+V   Abfahrten oder Ausstieg          T   Bis zum nächsten Ereignis
+E   Einsteigen oder aussteigen       X   Kamera öffnen oder auslösen
+M   Karte und Fahrtsuche             Z   Einmal zurückspulen
+P   Sitz wählen                      R   Gleichen Fall wiederholen
+Esc Pause und Menü                   N   Ansage im Bus wiederholen
+
+Auf dem Handy sind alle Aktionen über die Tasten im Bild erreichbar.
+Mit einem Finger umschauen, am Steuerkreis gehen. In Listen und Nachrichten
+bei Bedarf nach oben wischen. Alle Hinweise sind ohne Ton verständlich.
+Bei langsamer Grafik unter „Grafik & Ton“ die Auflösung etwas reduzieren.
+Bei gesperrtem Speicher bleiben neue Fotos nur für die aktuelle Sitzung.
+
+Zu zweit am selben Gerät
+Im Menü „Zu zweit“ wählen. Person 2 schaut weg. Person 1 fährt mindestens
+zwei Halte, macht im Bus ein bis drei Fensterfotos und steigt wieder aus.
+„Übergeben“ und „Spur versiegeln“ wählen. Das Gerät erst weiterreichen,
+wenn der dunkle Übergabebildschirm erscheint. Nach dem Spiel gibt es in
+der Auswertung „Rollen tauschen“.
+
+Freie Fahrt und Aufgaben A bis H erreichst du weiterhin im Menü.
+Die Fälle verwenden einen festen Spielfahrplan. Die Zeiten sind keine
+Reiseauskunft. Das Spiel braucht JavaScript, WebGL 2 und die lokalen Dateien.
+
+Smartphone
+Die separate Datei Linie-87-Phantom-Mobil.html enthält das komplette Spiel.
+Sie lässt sich in einem Browser öffnen, der lokale HTML-Dateien unterstützt.
+Falls das Gerät nur eine Vorschau zeigt, kannst du am PC im entpackten
+Spielordner „python3 Handy.py“ starten. Den angezeigten Code im gleichen
+vertrauenswürdigen WLAN scannen. Den Server danach mit Strg+C beenden.
+
+Nur falls du feststeckst, enthält HILFE-SPOILER.md die Lösungen.
